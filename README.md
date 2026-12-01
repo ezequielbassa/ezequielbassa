@@ -32,8 +32,8 @@ B.A. & Teaching Certification in Sociology — University of Buenos Aires · Dip
 
 | Project | What it shows | Links |
 |---|---|---|
-| **Americas Health Core Indicators Dashboard** | 338k PAHO records · 299 indicators · 49 countries · 5-pillar QA (25/25 tests) | [Live app](https://ezequielbassa.shinyapps.io/3Epidemiology/) · [Code](https://github.com/ezequielbassa/Portfolio-Dashboards/tree/main/Epidemiology) |
-| **Maritime Workplace Climate Dashboard** | Synthetic 12.5k-employee survey with built-in biases · 7-tab Shiny app · QA 28/28 tests | [Live app](https://ezequielbassa.shinyapps.io/maritime-climate-dashboard) · [Code](https://github.com/ezequielbassa/Portfolio-Dashboards/tree/main/maritime-climate-dashboard) |
+| **Americas Health Core Indicators Dashboard** | 337k PAHO records · 299 indicators · 49 countries · 5-pillar QA (25/25 tests) | [Live app](https://ezequielbassa.shinyapps.io/3Epidemiology/) · [Code](https://github.com/ezequielbassa/americas-health-dashboard) |
+| **Maritime Workplace Climate Dashboard** | Synthetic 12.5k-employee survey with built-in biases · 7-tab Shiny app · QA 28/28 tests | [Live app](https://ezequielbassa.shinyapps.io/maritime-climate-dashboard) · [Code](https://github.com/ezequielbassa/maritime-climate-dashboard) |
 
 ### Toolbox
 
